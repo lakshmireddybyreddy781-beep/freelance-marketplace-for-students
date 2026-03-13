@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Logout - StudentHire</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body class="bg-gray-50">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-lg fixed w-full z-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16">
+                <div class="flex items-center">
+                    <h1 class="text-2xl font-bold text-blue-600">StudentHire</h1>
+                </div>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="index.html" class="text-gray-700 hover:text-blue-600">Home</a>
+                    <a href="find-work.html" class="text-gray-700 hover:text-blue-600">Find Work</a>
+                    <a href="post-project.html" class="text-gray-700 hover:text-blue-600">Post Project</a>
+                    <a href="how-it-works.html" class="text-gray-700 hover:text-blue-600">How It Works</a>
+                </div>
+                <div class="flex items-center space-x-4">
+                    <a href="login.html" class="text-gray-700 hover:text-blue-600">Login</a>
+                    <a href="signup.html" class="bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700">Sign Up</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Logout Confirmation -->
+    <div class="min-h-screen flex items-center justify-center pt-16 pb-12">
+        <div class="max-w-md w-full mx-4">
+            <div class="bg-white rounded-lg shadow-md p-8 text-center">
+                <!-- Success Icon with Animation -->
+                <div class="mb-6 relative">
+                    <div class="w-24 h-24 bg-green-100 rounded-full flex items-center justify-center mx-auto animate-pulse">
+                        <i class="fas fa-check-circle text-5xl text-green-500"></i>
+                    </div>
+                    <!-- Loading spinner for logout process -->
+                    <div class="absolute inset-0 flex items-center justify-center opacity-0" id="loadingSpinner">
+                        <div class="w-24 h-24 border-4 border-blue-500 border-t-transparent rounded-full animate-spin"></div>
+                    </div>
+                </div>
+
+                <!-- Logout Status Messages -->
+                <div id="logoutMessage">
+                    <h2 class="text-3xl font-bold text-gray-900 mb-3">Logged Out Successfully</h2>
+                    <p class="text-gray-600 mb-6">You have been securely logged out of your account.</p>
+                </div>
+
+                <div id="redirectMessage" class="hidden">
+                    <h2 class="text-2xl font-bold text-gray-900 mb-3">Redirecting...</h2>
+                    <p class="text-gray-600 mb-6">Please wait while we redirect you to the home page.</p>
+                </div>
+
+                <!-- Progress Bar -->
+                <div class="w-full bg-gray-200 rounded-full h-2 mb-6">
+                    <div class="bg-blue-600 h-2 rounded-full" id="progressBar" style="width: 0%"></div>
+                </div>
+
+                <!-- Session Info -->
+                <div class="bg-gray-50 rounded-lg p-4 mb-6 text-left">
+                    <h3 class="font-semibold text-gray-700 mb-2">Session Details:</h3>
+                    <div class="space-y-2 text-sm text-gray-600">
+                        <div class="flex items-center">
+                            <i class="fas fa-clock text-gray-400 w-5"></i>
+                            <span>Logged out at: <span id="logoutTime">12:34 PM</span></span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-calendar text-gray-400 w-5"></i>
+                            <span>Date: <span id="logoutDate">March 12, 2026</span></span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-globe text-gray-400 w-5"></i>
+                            <span>All sessions terminated</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Action Buttons -->
+                <div class="space-y-3" id="actionButtons">
+                    <a href="index.html" class="block w-full bg-blue-600 text-white py-3 rounded-lg font-semibold hover:bg-blue-700 transition">
+                        <i class="fas fa-home mr-2"></i>Go to Homepage
+                    </a>
+                    <a href="login.html" class="block w-full border-2 border-blue-600 text-blue-600 py-3 rounded-lg font-semibold hover:bg-blue-50 transition">
+                        <i class="fas fa-sign-in-alt mr-2"></i>Login Again
+                    </a>
+                    <button onclick="window.history.back()" class="block w-full text-gray-600 py-2 hover:text-gray-800 transition">
+                        <i class="fas fa-arrow-left mr-2"></i>Go Back
+                    </button>
+                </div>
+
+                <!-- Alternative Options -->
+                <div class="mt-6 pt-6 border-t border-gray-200">
+                    <p class="text-sm text-gray-600 mb-3">Other options:</p>
+                    <div class="flex justify-center space-x-4">
+                        <a href="find-work.html" class="text-sm text-blue-600 hover:underline">Browse Work</a>
+                        <span class="text-gray-300">|</span>
+                        <a href="post-project.html" class="text-sm text-blue-600 hover:underline">Post Project</a>
+                        <span class="text-gray-300">|</span>
+                        <a href="signup.html" class="text-sm text-blue-600 hover:underline">Sign Up</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Recommended for You -->
+            <div class="mt-8 bg-white rounded-lg shadow-md p-6">
+                <h3 class="font-semibold text-lg mb-4">While you're here</h3>
+                <div class="grid grid-cols-2 gap-4">
+                    <a href="how-it-works.html" class="text-center p-3 border rounded-lg hover:bg-gray-50">
+                        <i class="fas fa-question-circle text-2xl text-blue-600 mb-2"></i>
+                        <p class="text-sm font-medium">How It Works</p>
+                    </a>
+                    <a href="student-showcase.html" class="text-center p-3 border rounded-lg hover:bg-gray-50">
+                        <i class="fas fa-trophy text-2xl text-blue-600 mb-2"></i>
+                        <p class="text-sm font-medium">Student Showcase</p>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Logout Script -->
+    <script>
+        // Display current time and date
+        function updateDateTime() {
+            const now = new Date();
+            
+            // Format time
+            const timeStr = now.toLocaleTimeString('en-US', { 
+                hour: '2-digit', 
+                minute: '2-digit',
+                hour12: true 
+            });
+            
+            // Format date
+            const dateStr = now.toLocaleDateString('en-US', { 
+                year: 'numeric', 
+                month: 'long', 
+                day: 'numeric' 
+            });
+            
+            document.getElementById('logoutTime').textContent = timeStr;
+            document.getElementById('logoutDate').textContent = dateStr;
+        }
+        
+        updateDateTime();
+
+        // Simulate logout process with progress bar
+        document.addEventListener('DOMContentLoaded', function() {
+            const progressBar = document.getElementById('progressBar');
+            const logoutMessage = document.getElementById('logoutMessage');
+            const redirectMessage = document.getElementById('redirectMessage');
+            const actionButtons = document.getElementById('actionButtons');
+            const loadingSpinner = document.getElementById('loadingSpinner');
+            
+            let width = 0;
+            const interval = setInterval(function() {
+                if (width >= 100) {
+                    clearInterval(interval);
+                    
+                    // Hide success message and show redirect message after progress completes
+                    setTimeout(() => {
+                        logoutMessage.classList.add('hidden');
+                        redirectMessage.classList.remove('hidden');
+                        actionButtons.classList.add('opacity-50', 'pointer-events-none');
+                        
+                        // Show loading spinner
+                        document.querySelector('.w-24.h-24').classList.add('opacity-0');
+                        loadingSpinner.classList.remove('opacity-0');
+                        
+                        // Auto redirect to home page
+                        setTimeout(() => {
+                            window.location.href = 'index.html';
+                        }, 2000);
+                    }, 500);
+                    
+                } else {
+                    width += 2; // Faster progress for demonstration
+                    progressBar.style.width = width + '%';
+                }
+            }, 50);
+        });
+
+        // Clear session storage on logout
+        sessionStorage.clear();
+        localStorage.removeItem('userToken'); // If using localStorage
+        
+        // Optional: Show logout toast notification
+        function showLogoutToast() {
+            const toast = document.createElement('div');
+            toast.className = 'fixed bottom-4 right-4 bg-green-500 text-white px-6 py-3 rounded-lg shadow-lg z-50 animate-bounce';
+            toast.innerHTML = '<i class="fas fa-check-circle mr-2"></i> Logged out successfully!';
+            document.body.appendChild(toast);
+            
+            setTimeout(() => {
+                toast.remove();
+            }, 3000);
+        }
+        
+        // Uncomment to show toast
+        // showLogoutToast();
+    </script>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-12 mt-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div>
+                    <h3 class="text-xl font-bold mb-4">StudentHire</h3>
+                    <p class="text-gray-400">Empowering students to build their freelance career</p>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Quick Links</h4>
+                    <ul class="space-y-2">
+                        <li><a href="about.html" class="text-gray-400 hover:text-white">About Us</a></li>
+                        <li><a href="contact.html" class="text-gray-400 hover:text-white">Contact</a></li>
+                        <li><a href="privacy.html" class="text-gray-400 hover:text-white">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">For Students</h4>
+                    <ul class="space-y-2">
+                        <li><a href="find-work.html" class="text-gray-400 hover:text-white">Find Work</a></li>
+                        <li><a href="create-profile.html" class="text-gray-400 hover:text-white">Create Profile</a></li>
+                        <li><a href="resources.html" class="text-gray-400 hover:text-white">Resources</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">For Employers</h4>
+                    <ul class="space-y-2">
+                        <li><a href="post-project.html" class="text-gray-400 hover:text-white">Post a Project</a></li>
+                        <li><a href="find-talent.html" class="text-gray-400 hover:text-white">Find Talent</a></li>
+                        <li><a href="pricing.html" class="text-gray-400 hover:text-white">Pricing</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-gray-700 mt-8 pt-8 text-center text-gray-400">
+                <p>&copy; 2024 StudentHire. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Additional CSS for animations -->
+    <style>
+        @keyframes slideIn {
+            from {
+                transform: translateY(20px);
+                opacity: 0;
+            }
+            to {
+                transform: translateY(0);
+                opacity: 1;
+            }
+        }
+        
+        .bg-white {
+            animation: slideIn 0.5s ease-out;
+        }
+        
+        .animate-pulse {
+            animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+        }
+        
+        @keyframes pulse {
+            0%, 100% {
+                opacity: 1;
+            }
+            50% {
+                opacity: .5;
+            }
+        }
+        
+        .pointer-events-none {
+            pointer-events: none;
+        }
+    </style>
+</body>
+</html>

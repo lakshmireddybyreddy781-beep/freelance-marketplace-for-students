@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Find Work - StudentHire</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body class="bg-gray-50">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-lg fixed w-full z-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16">
+                <div class="flex items-center">
+                    <h1 class="text-2xl font-bold text-blue-600">StudentHire</h1>
+                </div>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="index.html" class="text-gray-700 hover:text-blue-600">Home</a>
+                    <a href="find-work.html" class="text-blue-600 font-semibold">Find Work</a>
+                    <a href="post-project.html" class="text-gray-700 hover:text-blue-600">Post Project</a>
+                    <a href="how-it-works.html" class="text-gray-700 hover:text-blue-600">How It Works</a>
+                </div>
+                <div class="flex items-center space-x-4">
+                    <a href="login.html" class="text-gray-700 hover:text-blue-600">Login</a>
+                    <a href="signup.html" class="bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700">Sign Up</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <div class="pt-20 pb-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Search and Filter Section -->
+            <div class="bg-white rounded-lg shadow-md p-6 mb-8">
+                <div class="grid md:grid-cols-4 gap-4">
+                    <div class="md:col-span-2">
+                        <input type="text" placeholder="Search projects..." class="w-full px-4 py-2 border rounded-lg focus:outline-none focus:border-blue-600">
+                    </div>
+                    <div>
+                        <select class="w-full px-4 py-2 border rounded-lg focus:outline-none focus:border-blue-600">
+                            <option>All Categories</option>
+                            <option>Programming</option>
+                            <option>Design</option>
+                            <option>Writing</option>
+                            <option>Marketing</option>
+                            <option>Video Editing</option>
+                        </select>
+                    </div>
+                    <div>
+                        <select class="w-full px-4 py-2 border rounded-lg focus:outline-none focus:border-blue-600">
+                            <option>Budget: Any</option>
+                            <option>Under $100</option>
+                            <option>$100 - $500</option>
+                            <option>$500 - $1000</option>
+                            <option>Above $1000</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Projects List -->
+            <div class="space-y-6">
+                <!-- Project Card 1 -->
+                <div class="bg-white rounded-lg shadow-md p-6 hover:shadow-lg transition">
+                    <div class="flex justify-between items-start">
+                        <div>
+                            <h2 class="text-xl font-semibold text-gray-900">React.js Developer for E-commerce Website</h2>
+                            <div class="flex items-center mt-2 space-x-4">
+                                <span class="px-3 py-1 bg-blue-100 text-blue-600 rounded-full text-sm">Programming</span>
+                                <span class="text-sm text-gray-500"><i class="far fa-clock mr-1"></i> Posted 2 hours ago</span>
+                                <span class="text-sm text-gray-500"><i class="far fa-file-alt mr-1"></i> Proposals: 5</span>
+                            </div>
+                        </div>
+                        <span class="text-2xl font-bold text-blue-600">$800</span>
+                    </div>
+                    <p class="text-gray-600 mt-4">Looking for a student with React.js experience to build a modern e-commerce website. Must have knowledge of Redux and Stripe integration.</p>
+                    <div class="mt-4 flex items-center justify-between">
+                        <div class="flex items-center">
+                            <img src="https://via.placeholder.com/40" alt="Client" class="w-10 h-10 rounded-full">
+                            <div class="ml-3">
+                                <p class="text-sm font-medium">Tech Startup Inc.</p>
+                                <p class="text-xs text-gray-500">4.8 <i class="fas fa-star text-yellow-400"></i> (23 reviews)</p>
+                            </div>
+                        </div>
+                        <button class="bg-blue-600 text-white px-6 py-2 rounded-lg hover:bg-blue-700">Apply Now</button>
+                    </div>
+                </div>
+
+                <!-- Project Card 2 -->
+                <div class="bg-white rounded-lg shadow-md p-6 hover:shadow-lg transition">
+                    <div class="flex justify-between items-start">
+                        <div>
+                            <h2 class="text-xl font-semibold text-gray-900">Logo and Brand Identity Design</h2>
+                            <div class="flex items-center mt-2 space-x-4">
+                                <span class="px-3 py-1 bg-blue-100 text-blue-600 rounded-full text-sm">Design</span>
+                                <span class="text-sm text-gray-500"><i class="far fa-clock mr-1"></i> Posted 5 hours ago</span>
+                                <span class="text-sm text-gray-500"><i class="far fa-file-alt mr-1"></i> Proposals: 12</span>
+                            </div>
+                        </div>
+                        <span class="text-2xl font-bold text-blue-600">$250</span>
+                    </div>
+                    <p class="text-gray-600 mt-4">Need a creative student designer to create a modern logo and brand identity for a new sustainable fashion brand. Include business card design.</p>
+                    <div class="mt-4 flex items-center justify-between">
+                        <div class="flex items-center">
+                            <img src="https://via.placeholder.com/40" alt="Client" class="w-10 h-10 rounded-full">
+                            <div class="ml-3">
+                                <p class="text-sm font-medium">Eco Fashion Co.</p>
+                                <p class="text-xs text-gray-500">5.0 <i class="fas fa-star text-yellow-400"></i> (8 reviews)</p>
+                            </div>
+                        </div>
+                        <button class="bg-blue-600 text-white px-6 py-2 rounded-lg hover:bg-blue-700">Apply Now</button>
+                    </div>
+                </div>
+
+                <!-- Project Card 3 -->
+                <div class="bg-white rounded-lg shadow-md p-6 hover:shadow-lg transition">
+                    <div class="flex justify-between items-start">
+                        <div>
+                            <h2 class="text-xl font-semibold text-gray-900">Content Writer for Blog Posts</h2>
+                            <div class="flex items-center mt-2 space-x-4">
+                                <span class="px-3 py-1 bg-blue-100 text-blue-600 rounded-full text-sm">Writing</span>
+                                <span class="text-sm text-gray-500"><i class="far fa-clock mr-1"></i> Posted 1 day ago</span>
+                                <span class="text-sm text-gray-500"><i class="far fa-file-alt mr-1"></i> Proposals: 8</span>
+                            </div>
+                        </div>
+                        <span class="text-2xl font-bold text-blue-600">$150</span>
+                    </div>
+                    <p class="text-gray-600 mt-4">Seeking a student writer to create engaging blog posts about technology and programming. 5 articles per week, 1000 words each.</p>
+                    <div class="mt-4 flex items-center justify-between">
+                        <div class="flex items-center">
+                            <img src="https://via.placeholder.com/40" alt="Client" class="w-10 h-10 rounded-full">
+                            <div class="ml-3">
+                                <p class="text-sm font-medium">Tech Blog Media</p>
+                                <p class="text-xs text-gray-500">4.5 <i class="fas fa-star text-yellow-400"></i> (15 reviews)</p>
+                            </div>
+                        </div>
+                        <button class="bg-blue-600 text-white px-6 py-2 rounded-lg hover:bg-blue-700">Apply Now</button>
+                    </div>
+                </div>
+
+                <!-- Project Card 4 -->
+                <div class="bg-white rounded-lg shadow-md p-6 hover:shadow-lg transition">
+                    <div class="flex justify-between items-start">
+                        <div>
+                            <h2 class="text-xl font-semibold text-gray-900">Social Media Marketing Assistant</h2>
+                            <div class="flex items-center mt-2 space-x-4">
+                                <span class="px-3 py-1 bg-blue-100 text-blue-600 rounded-full text-sm">Marketing</span>
+                                <span class="text-sm text-gray-500"><i class="far fa-clock mr-1"></i> Posted 2 days ago</span>
+                                <span class="text-sm text-gray-500"><i class="far fa-file-alt mr-1"></i> Proposals: 20</span>
+                            </div>
+                        </div>
+                        <span class="text-2xl font-bold text-blue-600">$300</span>
+                    </div>
+                    <p class="text-gray-600 mt-4">Looking for a student to manage social media accounts, create content, and engage with followers. Experience with Instagram and TikTok required.</p>
+                    <div class="mt-4 flex items-center justify-between">
+                        <div class="flex items-center">
+                            <img src="https://via.placeholder.com/40" alt="Client" class="w-10 h-10 rounded-full">
+                            <div class="ml-3">
+                                <p class="text-sm font-medium">Local Cafe Chain</p>
+                                <p class="text-xs text-gray-500">4.2 <i class="fas fa-star text-yellow-400"></i> (6 reviews)</p>
+                            </div>
+                        </div>
+                        <button class="bg-blue-600 text-white px-6 py-2 rounded-lg hover:bg-blue-700">Apply Now</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Pagination -->
+            <div class="mt-8 flex justify-center">
+                <nav class="flex items-center space-x-2">
+                    <a href="#" class="px-3 py-2 rounded border hover:bg-gray-100">Previous</a>
+                    <a href="#" class="px-3 py-2 rounded bg-blue-600 text-white">1</a>
+                    <a href="#" class="px-3 py-2 rounded border hover:bg-gray-100">2</a>
+                    <a href="#" class="px-3 py-2 rounded border hover:bg-gray-100">3</a>
+                    <a href="#" class="px-3 py-2 rounded border hover:bg-gray-100">Next</a>
+                </nav>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer (same as index.html) -->
+    <footer class="bg-gray-800 text-white py-12">
+        <!-- Copy footer from index.html -->
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Footer content same as index.html -->
+        </div>
+    </footer>
+</body>
+</html>

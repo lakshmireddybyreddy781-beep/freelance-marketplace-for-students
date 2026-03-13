@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Post a Project - StudentHire</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body class="bg-gray-50">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-lg fixed w-full z-10">
+        <!-- Same navigation as find-work.html -->
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16">
+                <div class="flex items-center">
+                    <h1 class="text-2xl font-bold text-blue-600">StudentHire</h1>
+                </div>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="index.html" class="text-gray-700 hover:text-blue-600">Home</a>
+                    <a href="find-work.html" class="text-gray-700 hover:text-blue-600">Find Work</a>
+                    <a href="post-project.html" class="text-blue-600 font-semibold">Post Project</a>
+                    <a href="how-it-works.html" class="text-gray-700 hover:text-blue-600">How It Works</a>
+                </div>
+                <div class="flex items-center space-x-4">
+                    <a href="login.html" class="text-gray-700 hover:text-blue-600">Login</a>
+                    <a href="signup.html" class="bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700">Sign Up</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <div class="pt-20 pb-12">
+        <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-white rounded-lg shadow-md p-8">
+                <h1 class="text-3xl font-bold text-gray-900 mb-2">Post a New Project</h1>
+                <p class="text-gray-600 mb-8">Fill in the details below to find the perfect student freelancer</p>
+
+                <form>
+                    <!-- Project Title -->
+                    <div class="mb-6">
+                        <label class="block text-gray-700 font-semibold mb-2">Project Title</label>
+                        <input type="text" class="w-full px-4 py-2 border rounded-lg focus:outline-none focus:border-blue-600" placeholder="e.g., Need a React Developer for E-commerce Site">
+                        <p class="text-sm text-gray-500 mt-1">Keep it clear and descriptive</p>
+                    </div>
+
+                    <!-- Category -->
+                    <div class="mb-6">
+                        <label class="block text-gray-700 font-semibold mb-2">Category</label>
+                        <select class="w-full px-4 py-2 border rounded-lg focus:outline-none focus:border-blue-600">
+                            <option>Select a category</option>
+                            <option>Web Development</option>
+                            <option>Mobile App Development</option>
+                            <option>Graphic Design</option>
+                            <option>Content Writing</option>
+                            <option>Digital Marketing</option>
+                            <option>Video Editing</option>
+                            <option>Data Entry</option>
+                            <option>Other</option>
+                        </select>
+                    </div>
+
+                    <!-- Skills Required -->
+                    <div class="mb-6">
+                        <label class="block text-gray-700 font-semibold mb-2">Skills Required</label>
+                        <div class="border rounded-lg p-4">
+                            <div class="flex flex-wrap gap-2 mb-3">
+                                <span class="bg-blue-100 text-blue-600 px-3 py-1 rounded-full text-sm flex items-center">
+                                    React <i class="fas fa-times ml-2 cursor-pointer"></i>
+                                </span>
+                                <span class="bg-blue-100 text-blue-600 px-3 py-1 rounded-full text-sm flex items-center">
+                                    JavaScript <i class="fas fa-times ml-2 cursor-pointer"></i>
+                                </span>
+                            </div>
+                            <input type="text" class="w-full px-3 py-2 border rounded focus:outline-none focus:border-blue-600" placeholder="Type skill and press Enter">
+                        </div>
+                    </div>
+
+                    <!-- Project Description -->
+                    <div class="mb-6">
+                        <label class="block text-gray-700 font-semibold mb-2">Project Description</label>
+                        <textarea rows="6" class="w-full px-4 py-2 border rounded-lg focus:outline-none focus:border-blue-600" placeholder="Describe your project in detail..."></textarea>
+                        <p class="text-sm text-gray-500 mt-1">Include requirements, deliverables, and any specific instructions</p>
+                    </div>
+
+                    <!-- Budget Range -->
+                    <div class="mb-6">
+                        <label class="block text-gray-700 font-semibold mb-2">Budget Range</label>
+                        <div class="grid grid-cols-2 gap-4">
+                            <div>
+                                <input type="number" class="w-full px-4 py-2 border rounded-lg focus:outline-none focus:border-blue-600" placeholder="Min ($)">
+                            </div>
+                            <div>
+                                <input type="number" class="w-full px-4 py-2 border rounded-lg focus:outline-none focus:border-blue-600" placeholder="Max ($)">
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project Duration -->
+                    <div class="mb-6">
+                        <label class="block text-gray-700 font-semibold mb-2">Estimated Duration</label>
+                        <select class="w-full px-4 py-2 border rounded-lg focus:outline-none focus:border-blue-600">
+                            <option>Select duration</option>
+                            <option>Less than 1 week</option>
+                            <option>1-2 weeks</option>
+                            <option>2-4 weeks</option>
+                            <option>1-3 months</option>
+                            <option>3-6 months</option>
+                        </select>
+                    </div>
+
+                    <!-- Experience Level -->
+                    <div class="mb-6">
+                        <label class="block text-gray-700 font-semibold mb-4">Preferred Experience Level</label>
+                        <div class="space-y-2">
+                            <label class="flex items-center">
+                                <input type="radio" name="experience" class="mr-2">
+                                <span>Beginner (0-1 year experience)</span>
+                            </label>
+                            <label class="flex items-center">
+                                <input type="radio" name="experience" class="mr-2">
+                                <span>Intermediate (1-3 years experience)</span>
+                            </label>
+                            <label class="flex items-center">
+                                <input type="radio" name="experience" class="mr-2">
+                                <span>Expert (3+ years experience)</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- Attachments -->
+                    <div class="mb-6">
+                        <label class="block text-gray-700 font-semibold mb-2">Attachments (Optional)</label>
+                        <div class="border-2 border-dashed rounded-lg p-6 text-center">
+                            <i class="fas fa-cloud-upload-alt text-4xl text-gray-400 mb-2"></i>
+                            <p class="text-gray-600">Drag and drop files here or</p>
+                            <button type="button" class="text-blue-600 hover:text-blue-700">browse files</button>
+                            <p class="text-sm text-gray-500 mt-2">Max file size: 10MB</p>
+                        </div>
+                    </div>
+
+                    <!-- Additional Questions -->
+                    <div class="mb-6">
+                        <label class="block text-gray-700 font-semibold mb-4">Additional Questions (Optional)</label>
+                        <div class="space-y-3">
+                            <input type="text" class="w-full px-4 py-2 border rounded-lg focus:outline-none focus:border-blue-600" placeholder="Question 1">
+                            <input type="text" class="w-full px-4 py-2 border rounded-lg focus:outline-none focus:border-blue-600" placeholder="Question 2">
+                        </div>
+                    </div>
+
+                    <!-- Terms and Conditions -->
+                    <div class="mb-6">
+                        <label class="flex items-center">
+                            <input type="checkbox" class="mr-2">
+                            <span class="text-gray-700">I agree to the <a href="#" class="text-blue-600">Terms of Service</a> and <a href="#" class="text-blue-600">Privacy Policy</a></span>
+                        </label>
+                    </div>
+
+                    <!-- Submit Buttons -->
+                    <div class="flex space-x-4">
+                        <button type="submit" class="flex-1 bg-blue-600 text-white py-3 rounded-lg font-semibold hover:bg-blue-700">Post Project</button>
+                        <button type="button" class="flex-1 border-2 border-gray-300 text-gray-700 py-3 rounded-lg font-semibold hover:bg-gray-50">Save as Draft</button>
+                    </div>
+                </form>
+            </div>
+
+            <!-- Tips Card -->
+            <div class="mt-8 bg-blue-50 rounded-lg p-6">
+                <h3 class="font-semibold text-lg mb-3">Tips for a Great Project Post</h3>
+                <ul class="space-y-2 text-gray-700">
+                    <li><i class="fas fa-check text-green-500 mr-2"></i> Be specific about your requirements</li>
+                    <li><i class="fas fa-check text-green-500 mr-2"></i> Set a realistic budget range</li>
+                    <li><i class="fas fa-check text-green-500 mr-2"></i> Include examples or references</li>
+                    <li><i class="fas fa-check text-green-500 mr-2"></i> Mention if you prefer students from specific majors</li>
+                    <li><i class="fas fa-check text-green-500 mr-2"></i> Specify deadlines clearly</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer (same as index.html) -->
+    <footer class="bg-gray-800 text-white py-12">
+        <!-- Copy footer from index.html -->
+    </footer>
+</body>
+</html>

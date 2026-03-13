@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Messages - StudentHire</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body class="bg-gray-50">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-lg fixed w-full z-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16">
+                <div class="flex items-center">
+                    <a href="index.html" class="text-2xl font-bold text-blue-600">StudentHire</a>
+                </div>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="index.html" class="text-gray-700 hover:text-blue-600">Home</a>
+                    <a href="find-work.html" class="text-gray-700 hover:text-blue-600">Find Work</a>
+                    <a href="post-project.html" class="text-gray-700 hover:text-blue-600">Post Project</a>
+                    <a href="how-it-works.html" class="text-gray-700 hover:text-blue-600">How It Works</a>
+                </div>
+                <div class="flex items-center space-x-4">
+                    <div class="relative">
+                        <button class="flex items-center space-x-2 text-gray-700 hover:text-blue-600">
+                            <img src="https://via.placeholder.com/32" alt="Profile" class="w-8 h-8 rounded-full">
+                            <span>John Doe</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Messages Container -->
+    <div class="pt-20 pb-12 h-screen">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-full">
+            <div class="bg-white rounded-lg shadow-md h-full flex overflow-hidden">
+                <!-- Sidebar - Conversations List -->
+                <div class="w-1/3 border-r border-gray-200 flex flex-col">
+                    <!-- Search and Filters -->
+                    <div class="p-4 border-b border-gray-200">
+                        <div class="relative">
+                            <i class="fas fa-search absolute left-3 top-3 text-gray-400"></i>
+                            <input type="text" placeholder="Search messages..." class="w-full pl-10 pr-4 py-2 border rounded-lg focus:outline-none focus:border-blue-600">
+                        </div>
+                        <div class="flex space-x-2 mt-3">
+                            <button class="px-3 py-1 bg-blue-100 text-blue-600 rounded-full text-sm">All</button>
+                            <button class="px-3 py-1 text-gray-600 hover:bg-gray-100 rounded-full text-sm">Unread</button>
+                            <button class="px-3 py-1 text-gray-600 hover:bg-gray-100 rounded-full text-sm">Archived</button>
+                        </div>
+                    </div>
+
+                    <!-- Conversations List -->
+                    <div class="flex-1 overflow-y-auto">
+                        <!-- Conversation Item - Active -->
+                        <div class="flex items-center p-4 hover:bg-gray-50 cursor-pointer border-l-4 border-blue-600 bg-blue-50">
+                            <div class="relative">
+                                <img src="https://via.placeholder.com/48" alt="Avatar" class="w-12 h-12 rounded-full">
+                                <span class="absolute bottom-0 right-0 w-3 h-3 bg-green-500 border-2 border-white rounded-full"></span>
+                            </div>
+                            <div class="ml-3 flex-1">
+                                <div class="flex justify-between items-center">
+                                    <h3 class="font-semibold">Sarah Johnson</h3>
+                                    <span class="text-xs text-gray-500">2 min ago</span>
+                                </div>
+                                <p class="text-sm text-gray-600">Great! When can you start the project? I need it...</p>
+                                <div class="flex items-center mt-1">
+                                    <span class="bg-blue-600 text-white text-xs px-2 py-1 rounded-full">2</span>
+                                    <span class="text-xs text-gray-400 ml-2"><i class="far fa-check-circle text-green-500"></i> Read</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Conversation Item -->
+                        <div class="flex items-center p-4 hover:bg-gray-50 cursor-pointer">
+                            <div class="relative">
+                                <img src="https://via.placeholder.com/48" alt="Avatar" class="w-12 h-12 rounded-full">
+                                <span class="absolute bottom-0 right-0 w-3 h-3 bg-green-500 border-2 border-white rounded-full"></span>
+                            </div>
+                            <div class="ml-3 flex-1">
+                                <div class="flex justify-between items-center">
+                                    <h3 class="font-semibold">Michael Chen</h3>
+                                    <span class="text-xs text-gray-500">1 hour ago</span>
+                                </div>
+                                <p class="text-sm text-gray-600">Thanks for your proposal! Let's discuss the budget...</p>
+                                <div class="flex items-center mt-1">
+                                    <span class="text-xs text-gray-400"><i class="far fa-check-circle"></i> Sent</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Conversation Item -->
+                        <div class="flex items-center p-4 hover:bg-gray-50 cursor-pointer">
+                            <div class="relative">
+                                <img src="https://via.placeholder.com/48" alt="Avatar" class="w-12 h-12 rounded-full">
+                                <span class="absolute bottom-0 right-0 w-3 h-3 bg-gray-400 border-2 border-white rounded-full"></span>
+                            </div>
+                            <div class="ml-3 flex-1">
+                                <div class="flex justify-between items-center">
+                                    <h3 class="font-semibold">Emily Rodriguez</h3>
+                                    <span class="text-xs text-gray-500">3 hours ago</span>
+                                </div>
+                                <p class="text-sm text-gray-600">I've attached the first draft of the design. Please...</p>
+                                <div class="flex items-center mt-1">
+                                    <span class="bg-red-500 text-white text-xs px-2 py-1 rounded-full">1</span>
+                                    <span class="text-xs text-gray-400 ml-2"><i class="fas fa-paperclip text-gray-400"></i> 2</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Conversation Item -->
+                        <div class="flex items-center p-4 hover:bg-gray-50 cursor-pointer">
+                            <div class="relative">
+                                <img src="https://via.placeholder.com/48" alt="Avatar" class="w-12 h-12 rounded-full">
+                                <span class="absolute bottom-0 right-0 w-3 h-3 bg-green-500 border-2 border-white rounded-full"></span>
+                            </div>
+                            <div class="ml-3 flex-1">
+                                <div class="flex justify-between items-center">
+                                    <h3 class="font-semibold">TechStart Inc.</h3>
+                                    <span class="text-xs text-gray-500">Yesterday</span>
+                                </div>
+                                <p class="text-sm text-gray-600">Congratulations! You've been selected for the interview...</p>
+                                <div class="flex items-center mt-1">
+                                    <span class="text-xs text-gray-400"><i class="far fa-check-double text-blue-500"></i> Delivered</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Conversation Item -->
+                        <div class="flex items-center p-4 hover:bg-gray-50 cursor-pointer">
+                            <div class="relative">
+                                <img src="https://via.placeholder.com/48" alt="Avatar" class="w-12 h-12 rounded-full">
+                                <span class="absolute bottom-0 right-0 w-3 h-3 bg-green-500 border-2 border-white rounded-full"></span>
+                            </div>
+                            <div class="ml-3 flex-1">
+                                <div class="flex justify-between items-center">
+                                    <h3 class="font-semibold">David Kim</h3>
+                                    <span class="text-xs text-gray-500">Yesterday</span>
+                                </div>
+                                <p class="text-sm text-gray-600">When would be a good time for a video call?</p>
+                                <div class="flex items-center mt-1">
+                                    <span class="text-xs text-gray-400"><i class="far fa-clock"></i> Awaiting response</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- New Message Button -->
+                    <div class="p-4 border-t border-gray-200">
+                        <button class="w-full bg-blue-600 text-white py-2 rounded-lg hover:bg-blue-700 flex items-center justify-center">
+                            <i class="fas fa-plus-circle mr-2"></i> New Message
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Main Chat Area -->
+                <div class="flex-1 flex flex-col">
+                    <!-- Chat Header -->
+                    <div class="p-4 border-b border-gray-200 flex justify-between items-center">
+                        <div class="flex items-center">
+                            <img src="https://via.placeholder.com/40" alt="Avatar" class="w-10 h-10 rounded-full">
+                            <div class="ml-3">
+                                <h2 class="font-semibold">Sarah Johnson</h2>
+                                <p class="text-xs text-green-500 flex items-center">
+                                    <span class="w-2 h-2 bg-green-500 rounded-full mr-1"></span>
+                                    Active now
+                                </p>
+                            </div>
+                        </div>
+                        <div class="flex space-x-2">
+                            <button class="p-2 hover:bg-gray-100 rounded-full">
+                                <i class="fas fa-phone-alt text-gray-600"></i>
+                            </button>
+                            <button class="p-2 hover:bg-gray-100 rounded-full">
+                                <i class="fas fa-video text-gray-600"></i>
+                            </button>
+                            <button class="p-2 hover:bg-gray-100 rounded-full">
+                                <i class="fas fa-ellipsis-v text-gray-600"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Messages Area -->
+                    <div class="flex-1 overflow-y-auto p-4 space-y-4 bg-gray-50">
+                        <!-- Date Separator -->
+                        <div class="text-center">
+                            <span class="bg-gray-200 text-gray-600 text-xs px-2 py-1 rounded">Today</span>
+                        </div>
+
+                        <!-- Received Message -->
+                        <div class="flex items-start space-x-3">
+                            <img src="https://via.placeholder.com/32" alt="Avatar" class="w-8 h-8 rounded-full">
+                            <div>
+                                <div class="bg-white rounded-lg p-3 max-w-md shadow-sm">
+                                    <p class="text-gray-800">Hi John! I saw your profile and I'm interested in discussing a potential project with you.</p>
+                                </div>
+                                <span class="text-xs text-gray-500 mt-1 ml-1">10:30 AM</span>
+                            </div>
+                        </div>
+
+                        <!-- Sent Message -->
+                        <div class="flex items-start space-x-3 justify-end">
+                            <div class="text-right">
+                                <div class="bg-blue-600 text-white rounded-lg p-3 max-w-md shadow-sm">
+                                    <p>Hi Sarah! Thanks for reaching out. I'd love to hear more about the project.</p>
+                                </div>
+                                <span class="text-xs text-gray-500 mt-1 mr-1 flex items-center justify-end">
+                                    10:32 AM 
+                                    <i class="fas fa-check-circle text-green-500 ml-1"></i>
+                                </span>
+                            </div>
+                            <img src="https://via.placeholder.com/32" alt="Your avatar" class="w-8 h-8 rounded-full">
+                        </div>
+
+                        <!-- Received Message with Attachment -->
+                        <div class="flex items-start space-x-3">
+                            <img src="https://via.placeholder.com/32" alt="Avatar" class="w-8 h-8 rounded-full">
+                            <div>
+                                <div class="bg-white rounded-lg p-3 max-w-md shadow-sm">
+                                    <p class="text-gray-800">Great! Here's the project brief. Let me know what you think.</p>
+                                    <div class="mt-2 p-2 bg-gray-50 rounded border flex items-center">
+                                        <i class="fas fa-file-pdf text-red-500 text-xl mr-2"></i>
+                                        <div class="flex-1">
+                                            <p class="text-sm font-medium">Project_Brief.pdf</p>
+                                            <p class="text-xs text-gray-500">2.4 MB</p>
+                                        </div>
+                                        <button class="text-blue-600 hover:text-blue-700">
+                                            <i class="fas fa-download"></i>
+                                        </button>
+                                    </div>
+                                </div>
+                                <span class="text-xs text-gray-500 mt-1 ml-1">10:35 AM</span>
+                            </div>
+                        </div>
+
+                        <!-- Sent Message -->
+                        <div class="flex items-start space-x-3 justify-end">
+                            <div class="text-right">
+                                <div class="bg-blue-600 text-white rounded-lg p-3 max-w-md shadow-sm">
+                                    <p>This looks interesting! I have experience with similar projects. When would you need it completed by?</p>
+                                </div>
+                                <span class="text-xs text-gray-500 mt-1 mr-1 flex items-center justify-end">
+                                    10:38 AM 
+                                    <i class="fas fa-check-circle text-green-500 ml-1"></i>
+                                </span>
+                            </div>
+                            <img src="https://via.placeholder.com/32" alt="Your avatar" class="w-8 h-8 rounded-full">
+                        </div>
+
+                        <!-- Received Message -->
+                        <div class="flex items-start space-x-3">
+                            <img src="https://via.placeholder.com/32" alt="Avatar" class="w-8 h-8 rounded-full">
+                            <div>
+                                <div class="bg-white rounded-lg p-3 max-w-md shadow-sm">
+                                    <p>I'd like to have it done within 2 weeks if possible. Does that work for your schedule?</p>
+                                </div>
+                                <span class="text-xs text-gray-500 mt-1 ml-1">10:40 AM</span>
+                            </div>
+                        </div>
+
+                        <!-- Typing Indicator -->
+                        <div class="flex items-center space-x-2">
+                            <img src="https://via.placeholder.com/24" alt="Avatar" class="w-6 h-6 rounded-full">
+                            <div class="bg-gray-200 rounded-full px-4 py-2">
+                                <div class="flex space-x-1">
+                                    <div class="w-2 h-2 bg-gray-500 rounded-full animate-bounce"></div>
+                                    <div class="w-2 h-2 bg-gray-500 rounded-full animate-bounce" style="animation-delay: 0.2s"></div>
+                                    <div class="w-2 h-2 bg-gray-500 rounded-full animate-bounce" style="animation-delay: 0.4s"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Message Input -->
+                    <div class="p-4 border-t border-gray-200">
+                        <div class="flex items-end space-x-2">
+                            <div class="flex-1">
+                                <div class="border rounded-lg overflow-hidden focus-within:border-blue-600">
+                                    <textarea rows="2" class="w-full p-3 focus:outline-none resize-none" placeholder="Type your message..."></textarea>
+                                    <div class="flex justify-between items-center p-2 bg-gray-50">
+                                        <div class="flex space-x-2">
+                                            <button class="p-1 hover:bg-gray-200 rounded">
+                                                <i class="fas fa-paperclip text-gray-600"></i>
+                                            </button>
+                                            <button class="p-1 hover:bg-gray-200 rounded">
+                                                <i class="fas fa-image text-gray-600"></i>
+                                            </button>
+                                            <button class="p-1 hover:bg-gray-200 rounded">
+                                                <i class="fas fa-smile text-gray-600"></i>
+                                            </button>
+                                        </div>
+                                        <span class="text-xs text-gray-400">Press Enter to send</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <button class="bg-blue-600 text-white p-3 rounded-lg hover:bg-blue-700">
+                                <i class="fas fa-paper-plane"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Quick Reply Modal (Hidden by default) -->
+    <div id="quickReplyModal" class="hidden fixed inset-0 bg-black bg-opacity-50 flex items-center justify-center z-50">
+        <div class="bg-white rounded-lg max-w-md w-full mx-4">
+            <div class="p-6">
+                <div class="flex justify-between items-center mb-4">
+                    <h3 class="text-xl font-bold">Quick Reply</h3>
+                    <button onclick="closeModal()" class="text-gray-500 hover:text-gray-700">
+                        <i class="fas fa-times"></i>
+                    </button>
+                </div>
+                <div class="space-y-4">
+                    <div>
+                        <label class="block text-gray-700 mb-2">Select template</label>
+                        <select class="w-full border rounded-lg p-2">
+                            <option>Thank you for reaching out</option>
+                            <option>I'm interested in the project</option>
+                            <option>Let's schedule a call</option>
+                            <option>Proposal accepted</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label class="block text-gray-700 mb-2">Preview</label>
+                        <div class="bg-gray-50 p-3 rounded-lg">
+                            <p class="text-gray-700">Thank you for your message. I'm interested in discussing this opportunity further. When would be a good time for a call?</p>
+                        </div>
+                    </div>
+                    <div class="flex space-x-3">
+                        <button class="flex-1 bg-blue-600 text-white py-2 rounded-lg hover:bg-blue-700">Send</button>
+                        <button onclick="closeModal()" class="flex-1 border border-gray-300 py-2 rounded-lg hover:bg-gray-50">Cancel</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script>
+        // Modal functions
+        function openModal() {
+            document.getElementById('quickReplyModal').classList.remove('hidden');
+        }
+        
+        function closeModal() {
+            document.getElementById('quickReplyModal').classList.add('hidden');
+        }
+
+        // Close modal when clicking outside
+        window.onclick = function(event) {
+            const modal = document.getElementById('quickReplyModal');
+            if (event.target == modal) {
+                closeModal();
+            }
+        }
+
+        // Simulate typing animation
+        function simulateTyping() {
+            const typingIndicator = document.querySelector('.animate-bounce');
+            if (typingIndicator) {
+                setInterval(() => {
+                    // Randomly show/hide typing indicator
+                    const shouldShow = Math.random() > 0.7;
+                    typingIndicator.closest('.flex.items-center').style.display = shouldShow ? 'flex' : 'none';
+                }, 5000);
+            }
+        }
+
+        // Message read receipts
+        function markAsRead() {
+            const messages = document.querySelectorAll('.bg-blue-600');
+            messages.forEach(msg => {
+                const timeElement = msg.closest('.text-right').querySelector('.text-xs');
+                if (timeElement) {
+                    const checkIcon = document.createElement('i');
+                    checkIcon.className = 'fas fa-check-double text-blue-500 ml-1 text-xs';
+                    timeElement.appendChild(checkIcon);
+                }
+            });
+        }
+
+        // Initialize
+        document.addEventListener('DOMContentLoaded', function() {
+            simulateTyping();
+            
+            // Auto-scroll to bottom
+            const messagesArea = document.querySelector('.overflow-y-auto');
+            if (messagesArea) {
+                messagesArea.scrollTop = messagesArea.scrollHeight;
+            }
+        });
+
+        // Handle enter key to send message
+        document.querySelector('textarea')?.addEventListener('keypress', function(e) {
+            if (e.key === 'Enter' && !e.shiftKey) {
+                e.preventDefault();
+                // Add message sending logic here
+                alert('Message sent! (Demo only)');
+            }
+        });
+
+        // Conversation click handler
+        document.querySelectorAll('.cursor-pointer').forEach(item => {
+            item.addEventListener('click', function() {
+                // Remove active state from all conversations
+                document.querySelectorAll('.cursor-pointer').forEach(conv => {
+                    conv.classList.remove('border-l-4', 'border-blue-600', 'bg-blue-50');
+                });
+                // Add active state to clicked conversation
+                this.classList.add('border-l-4', 'border-blue-600', 'bg-blue-50');
+            });
+        });
+    </script>
+
+    <!-- Additional Styles -->
+    <style>
+        /* Custom scrollbar */
+        .overflow-y-auto::-webkit-scrollbar {
+            width: 6px;
+        }
+        
+        .overflow-y-auto::-webkit-scrollbar-track {
+            background: #f1f1f1;
+        }
+        
+        .overflow-y-auto::-webkit-scrollbar-thumb {
+            background: #cbd5e0;
+            border-radius: 3px;
+        }
+        
+        .overflow-y-auto::-webkit-scrollbar-thumb:hover {
+            background: #a0aec0;
+        }
+
+        /* Animation for typing indicator */
+        @keyframes bounce {
+            0%, 100% {
+                transform: translateY(0);
+            }
+            50% {
+                transform: translateY(-5px);
+            }
+        }
+        
+        .animate-bounce {
+            animation: bounce 1s infinite;
+        }
+
+        /* Message hover effects */
+        .bg-white, .bg-blue-600 {
+            transition: transform 0.2s;
+        }
+        
+        .bg-white:hover {
+            transform: translateX(2px);
+        }
+        
+        .bg-blue-600:hover {
+            transform: translateX(-2px);
+        }
+    </style>
+</body>
+</html>

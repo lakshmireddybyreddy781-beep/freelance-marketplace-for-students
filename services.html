@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services - StudentHire</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body class="bg-gray-50">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-lg fixed w-full z-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16">
+                <div class="flex items-center">
+                    <a href="index.html" class="text-2xl font-bold text-blue-600">StudentHire</a>
+                </div>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="index.html" class="text-gray-700 hover:text-blue-600">Home</a>
+                    <a href="find-work.html" class="text-gray-700 hover:text-blue-600">Find Work</a>
+                    <a href="services.html" class="text-blue-600 font-semibold">Services</a>
+                    <a href="how-it-works.html" class="text-gray-700 hover:text-blue-600">How It Works</a>
+                </div>
+                <div class="flex items-center space-x-4">
+                    <a href="login.html" class="text-gray-700 hover:text-blue-600">Login</a>
+                    <a href="signup.html" class="bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700">Sign Up</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="pt-24 pb-16 bg-gradient-to-r from-blue-600 to-indigo-600 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h1 class="text-4xl md:text-5xl font-bold mb-6">Student-Powered Services</h1>
+            <p class="text-xl max-w-3xl mx-auto mb-8">
+                Quality work at student-friendly prices. Browse services offered by talented students across various categories.
+            </p>
+            <div class="flex justify-center space-x-4">
+                <input type="text" placeholder="Search for services..." class="px-6 py-3 rounded-lg w-96 text-gray-900 focus:outline-none">
+                <button class="bg-white text-blue-600 px-8 py-3 rounded-lg font-semibold hover:bg-gray-100">
+                    <i class="fas fa-search mr-2"></i>Search
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories Filter -->
+    <section class="py-8 bg-white border-b">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-wrap justify-center gap-3">
+                <button class="px-4 py-2 bg-blue-600 text-white rounded-full text-sm">All Services</button>
+                <button class="px-4 py-2 border rounded-full text-sm hover:bg-gray-50">Programming & Tech</button>
+                <button class="px-4 py-2 border rounded-full text-sm hover:bg-gray-50">Graphic Design</button>
+                <button class="px-4 py-2 border rounded-full text-sm hover:bg-gray-50">Writing & Translation</button>
+                <button class="px-4 py-2 border rounded-full text-sm hover:bg-gray-50">Digital Marketing</button>
+                <button class="px-4 py-2 border rounded-full text-sm hover:bg-gray-50">Video & Animation</button>
+                <button class="px-4 py-2 border rounded-full text-sm hover:bg-gray-50">Music & Audio</button>
+                <button class="px-4 py-2 border rounded-full text-sm hover:bg-gray-50">Data Science</button>
+                <button class="px-4 py-2 border rounded-full text-sm hover:bg-gray-50">Business</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Grid -->
+    <section class="py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Featured Services Banner -->
+            <div class="bg-gradient-to-r from-yellow-400 to-orange-500 rounded-lg p-6 mb-8 text-white">
+                <div class="flex items-center justify-between">
+                    <div>
+                        <h2 class="text-2xl font-bold mb-2">✨ Featured Student Services</h2>
+                        <p>Top-rated services from our best student freelancers</p>
+                    </div>
+                    <i class="fas fa-star text-5xl opacity-50"></i>
+                </div>
+            </div>
+
+            <!-- Services Grid -->
+            <div class="grid md:grid-cols-3 lg:grid-cols-4 gap-6">
+                <!-- Service Card 1 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-lg transition group">
+                    <div class="relative">
+                        <img src="https://images.unsplash.com/photo-1581291518633-83b4ebd1d83e?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Web Development" class="w-full h-48 object-cover group-hover:scale-105 transition duration-300">
+                        <span class="absolute top-3 right-3 bg-yellow-400 text-xs px-2 py-1 rounded-full">Featured</span>
+                    </div>
+                    <div class="p-5">
+                        <div class="flex items-center mb-3">
+                            <img src="https://via.placeholder.com/32" alt="Student" class="w-8 h-8 rounded-full">
+                            <div class="ml-2">
+                                <h4 class="font-semibold text-sm">Alex Chen</h4>
+                                <div class="flex items-center text-xs">
+                                    <span class="text-yellow-400">★★★★★</span>
+                                    <span class="text-gray-500 ml-1">(124)</span>
+                                </div>
+                            </div>
+                        </div>
+                        <h3 class="font-semibold mb-2">I will build a responsive website with React.js</h3>
+                        <p class="text-sm text-gray-600 mb-3">Professional, modern, and mobile-friendly websites tailored to your needs.</p>
+                        <div class="flex items-center justify-between">
+                            <div>
+                                <span class="text-xs text-gray-500">Starting at</span>
+                                <p class="text-xl font-bold text-blue-600">$150</p>
+                            </div>
+                            <button class="text-blue-600 hover:text-blue-700 text-sm font-semibold">View Details →</button>
+                        </div>
+                        <div class="mt-3 flex items-center text-xs text-gray-500">
+                            <i class="far fa-clock mr-1"></i> 3 days delivery
+                            <i class="fas fa-shopping-cart ml-3 mr-1"></i> 23 orders
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Service Card 2 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-lg transition group">
+                    <div class="relative">
+                        <img src="https://images.unsplash.com/photo-1586717791821-3f44a563fa4c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Graphic Design" class="w-full h-48 object-cover group-hover:scale-105 transition duration-300">
+                        <span class="absolute top-3 left-3 bg-green-500 text-white text-xs px-2 py-1 rounded-full">Top Rated</span>
+                    </div>
+                    <div class="p-5">
+                        <div class="flex items-center mb-3">
+                            <img src="https://via.placeholder.com/32" alt="Student" class="w-8 h-8 rounded-full">
+                            <div class="ml-2">
+                                <h4 class="font-semibold text-sm">Sarah Miller</h4>
+                                <div class="flex items-center text-xs">
+                                    <span class="text-yellow-400">★★★★★</span>
+                                    <span class="text-gray-500 ml-1">(89)</span>
+                                </div>
+                            </div>
+                        </div>
+                        <h3 class="font-semibold mb-2">I will design a professional logo for your brand</h3>
+                        <p class="text-sm text-gray-600 mb-3">Minimalist, modern, and creative logo designs that represent your brand identity.</p>
+                        <div class="flex items-center justify-between">
+                            <div>
+                                <span class="text-xs text-gray-500">Starting at</span>
+                                <p class="text-xl font-bold text-blue-600">$80</p>
+                            </div>
+                            <button class="text-blue-600 hover:text-blue-700 text-sm font-semibold">View Details →</button>
+                        </div>
+                        <div class="mt-3 flex items-center text-xs text-gray-500">
+                            <i class="far fa-clock mr-1"></i> 2 days delivery
+                            <i class="fas fa-shopping-cart ml-3 mr-1"></i> 45 orders
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Service Card 3 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-lg transition group">
+                    <img src="https://images.unsplash.com/photo-1515378791036-0648a3ef77b2?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Content Writing" class="w-full h-48 object-cover group-hover:scale-105 transition duration-300">
+                    <div class="p-5">
+                        <div class="flex items-center mb-3">
+                            <img src="https://via.placeholder.com/32" alt="Student" class="w-8 h-8 rounded-full">
+                            <div class="ml-2">
+                                <h4 class="font-semibold text-sm">Emily Zhang</h4>
+                                <div class="flex items-center text-xs">
+                                    <span class="text-yellow-400">★★★★★</span>
+                                    <span class="text-gray-500 ml-1">(156)</span>
+                                </div>
+                            </div>
+                        </div>
+                        <h3 class="font-semibold mb-2">I will write engaging blog posts and articles</h3>
+                        <p class="text-sm text-gray-600 mb-3">SEO-optimized content that drives traffic and engages your audience.</p>
+                        <div class="flex items-center justify-between">
+                            <div>
+                                <span class="text-xs text-gray-500">Starting at</span>
+                                <p class="text-xl font-bold text-blue-600">$50</p>
+                            </div>
+                            <button class="text-blue-600 hover:text-blue-700 text-sm font-semibold">View Details →</button>
+                        </div>
+                        <div class="mt-3 flex items-center text-xs text-gray-500">
+                            <i class="far fa-clock mr-1"></i> 4 days delivery
+                            <i class="fas fa-shopping-cart ml-3 mr-1"></i> 67 orders
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Service Card 4 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-lg transition group">
+                    <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Social Media" class="w-full h-48 object-cover group-hover:scale-105 transition duration-300">
+                    <div class="p-5">
+                        <div class="flex items-center mb-3">
+                            <img src="https://via.placeholder.com/32" alt="Student" class="w-8 h-8 rounded-full">
+                            <div class="ml-2">
+                                <h4 class="font-semibold text-sm">Marcus Johnson</h4>
+                                <div class="flex items-center text-xs">
+                                    <span class="text-yellow-400">★★★★★</span>
+                                    <span class="text-gray-500 ml-1">(67)</span>
+                                </div>
+                            </div>
+                        </div>
+                        <h3 class="font-semibold mb-2">I will manage your social media accounts</h3>
+                        <p class="text-sm text-gray-600 mb-3">Content creation, scheduling, and engagement across all platforms.</p>
+                        <div class="flex items-center justify-between">
+                            <div>
+                                <span class="text-xs text-gray-500">Starting at</span>
+                                <p class="text-xl font-bold text-blue-600">$120</p>
+                            </div>
+                            <button class="text-blue-600 hover:text-blue-700 text-sm font-semibold">View Details →</button>
+                        </div>
+                        <div class="mt-3 flex items-center text-xs text-gray-500">
+                            <i class="far fa-clock mr-1"></i> Weekly package
+                            <i class="fas fa-shopping-cart ml-3 mr-1"></i> 34 orders
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Service Card 5 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-lg transition group">
+                    <img src="https://images.unsplash.com/photo-1551650975-87deedd944c3?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Mobile App" class="w-full h-48 object-cover group-hover:scale-105 transition duration-300">
+                    <span class="absolute top-3 right-3 bg-purple-500 text-white text-xs px-2 py-1 rounded-full">New</span>
+                    <div class="p-5">
+                        <div class="flex items-center mb-3">
+                            <img src="https://via.placeholder.com/32" alt="Student" class="w-8 h-8 rounded-full">
+                            <div class="ml-2">
+                                <h4 class="font-semibold text-sm">David Park</h4>
+                                <div class="flex items-center text-xs">
+                                    <span class="text-yellow-400">★★★★☆</span>
+                                    <span class="text-gray-500 ml-1">(23)</span>
+                                </div>
+                            </div>
+                        </div>
+                        <h3 class="font-semibold mb-2">I will develop your mobile app idea</h3>
+                        <p class="text-sm text-gray-600 mb-3">iOS and Android app development using React Native.</p>
+                        <div class="flex items-center justify-between">
+                            <div>
+                                <span class="text-xs text-gray-500">Starting at</span>
+                                <p class="text-xl font-bold text-blue-600">$500</p>
+                            </div>
+                            <button class="text-blue-600 hover:text-blue-700 text-sm font-semibold">View Details →</button>
+                        </div>
+                        <div class="mt-3 flex items-center text-xs text-gray-500">
+                            <i class="far fa-clock mr-1"></i> 14 days delivery
+                            <i class="fas fa-shopping-cart ml-3 mr-1"></i> 12 orders
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Service Card 6 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-lg transition group">
+                    <img src="https://images.unsplash.com/photo-1573164713988-8665fc963095?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Video Editing" class="w-full h-48 object-cover group-hover:scale-105 transition duration-300">
+                    <div class="p-5">
+                        <div class="flex items-center mb-3">
+                            <img src="https://via.placeholder.com/32" alt="Student" class="w-8 h-8 rounded-full">
+                            <div class="ml-2">
+                                <h4 class="font-semibold text-sm">Lisa Wang</h4>
+                                <div class="flex items-center text-xs">
+                                    <span class="text-yellow-400">★★★★★</span>
+                                    <span class="text-gray-500 ml-1">(92)</span>
+                                </div>
+                            </div>
+                        </div>
+                        <h3 class="font-semibold mb-2">I will edit your videos professionally</h3>
+                        <p class="text-sm text-gray-600 mb-3">Color grading, transitions, and effects to make your videos stand out.</p>
+                        <div class="flex items-center justify-between">
+                            <div>
+                                <span class="text-xs text-gray-500">Starting at</span>
+                                <p class="text-xl font-bold text-blue-600">$100</p>
+                            </div>
+                            <button class="text-blue-600 hover:text-blue-700 text-sm font-semibold">View Details →</button>
+                        </div>
+                        <div class="mt-3 flex items-center text-xs text-gray-500">
+                            <i class="far fa-clock mr-1"></i> 5 days delivery
+                            <i class="fas fa-shopping-cart ml-3 mr-1"></i> 56 orders
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Service Card 7 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-lg transition group">
+                    <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="SEO" class="w-full h-48 object-cover group-hover:scale-105 transition duration-300">
+                    <div class="p-5">
+                        <div class="flex items-center mb-3">
+                            <img src="https://via.placeholder.com/32" alt="Student" class="w-8 h-8 rounded-full">
+                            <div class="ml-2">
+                                <h4 class="font-semibold text-sm">James Wilson</h4>
+                                <div class="flex items-center text-xs">
+                                    <span class="text-yellow-400">★★★★☆</span>
+                                    <span class="text-gray-500 ml-1">(45)</span>
+                                </div>
+                            </div>
+                        </div>
+                        <h3 class="font-semibold mb-2">I will optimize your website for SEO</h3>
+                        <p class="text-sm text-gray-600 mb-3">Improve your search rankings and drive organic traffic.</p>
+                        <div class="flex items-center justify-between">
+                            <div>
+                                <span class="text-xs text-gray-500">Starting at</span>
+                                <p class="text-xl font-bold text-blue-600">$200</p>
+                            </div>
+                            <button class="text-blue-600 hover:text-blue-700 text-sm font-semibold">View Details →</button>
+                        </div>
+                        <div class="mt-3 flex items-center text-xs text-gray-500">
+                            <i class="far fa-clock mr-1"></i> 7 days delivery
+                            <i class="fas fa-shopping-cart ml-3 mr-1"></i> 28 orders
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Service Card 8 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-lg transition group">
+                    <img src="https://images.unsplash.com/photo-1587440871875-191322ee64b0?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Translation" class="w-full h-48 object-cover group-hover:scale-105 transition duration-300">
+                    <div class="p-5">
+                        <div class="flex items-center mb-3">
+                            <img src="https://via.placeholder.com/32" alt="Student" class="w-8 h-8 rounded-full">
+                            <div class="ml-2">
+                                <h4 class="font-semibold text-sm">Maria Garcia</h4>
+                                <div class="flex items-center text-xs">
+                                    <span class="text-yellow-400">★★★★★</span>
+                                    <span class="text-gray-500 ml-1">(78)</span>
+                                </div>
+                            </div>
+                        </div>
+                        <h3 class="font-semibold mb-2">I will translate your content professionally</h3>
+                        <p class="text-sm text-gray-600 mb-3">Spanish, French, and English translation services.</p>
+                        <div class="flex items-center justify-between">
+                            <div>
+                                <span class="text-xs text-gray-500">Starting at</span>
+                                <p class="text-xl font-bold text-blue-600">$40</p>
+                            </div>
+                            <button class="text-blue-600 hover:text-blue-700 text-sm font-semibold">View Details →</button>
+                        </div>
+                        <div class="mt-3 flex items-center text-xs text-gray-500">
+                            <i class="far fa-clock mr-1"></i> 2 days delivery
+                            <i class="fas fa-shopping-cart ml-3 mr-1"></i> 89 orders
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Load More Button -->
+            <div class="text-center mt-12">
+                <button class="bg-blue-600 text-white px-8 py-3 rounded-lg font-semibold hover:bg-blue-700">
+                    Load More Services
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works for Services -->
+    <section class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl font-bold text-center mb-12">How Student Services Work</h2>
+            <div class="grid md:grid-cols-4 gap-8">
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-search text-blue-600 text-xl"></i>
+                    </div>
+                    <h3 class="font-semibold mb-2">1. Find a Service</h3>
+                    <p class="text-sm text-gray-600">Browse services by category or search for what you need</p>
+                </div>
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-comment text-blue-600 text-xl"></i>
+                    </div>
+                    <h3 class="font-semibold mb-2">2. Discuss Details</h3>
+                    <p class="text-sm text-gray-600">Message the student to discuss your specific requirements</p>
+                </div>
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-shopping-cart text-blue-600 text-xl"></i>
+                    </div>
+                    <h3 class="font-semibold mb-2">3. Place Order</h3>
+                    <p class="text-sm text-gray-600">Securely purchase the service and make payment</p>
+                </div>
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-check-circle text-blue-600 text-xl"></i>
+                    </div>
+                    <h3 class="font-semibold mb-2">4. Get Results</h3>
+                    <p class="text-sm text-gray-600">Receive your completed work and leave a review</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Student Services -->
+    <section class="py-16 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl font-bold text-center mb-12">Why Choose Student Services</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white p-6 rounded-lg shadow-md">
+                    <i class="fas fa-dollar-sign text-4xl text-green-500 mb-4"></i>
+                    <h3 class="text-xl font-semibold mb-2">Affordable Rates</h3>
+                    <p class="text-gray-600">Get quality work at student-friendly prices, perfect for startups and small businesses.</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-md">
+                    <i class="fas fa-clock text-4xl text-blue-500 mb-4"></i>
+                    <h3 class="text-xl font-semibold mb-2">Fast Delivery</h3>
+                    <p class="text-gray-600">Students are motivated and deliver work quickly to build their reputation.</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-md">
+                    <i class="fas fa-star text-4xl text-yellow-500 mb-4"></i>
+                    <h3 class="text-xl font-semibold mb-2">Quality Work</h3>
+                    <p class="text-gray-600">Skilled students with fresh knowledge and up-to-date skills.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Become a Seller CTA -->
+    <section class="py-16 bg-gradient-to-r from-blue-600 to-indigo-600 text-white">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-3xl font-bold mb-4">Are You a Student?</h2>
+            <p class="text-xl mb-8">Start offering your services and earn money while studying</p>
+            <a href="become-seller.html" class="bg-white text-blue-600 px-8 py-3 rounded-lg font-semibold hover:bg-gray-100 inline-block">
+                Become a Seller
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div>
+                    <h3 class="text-xl font-bold mb-4">StudentHire</h3>
+                    <p class="text-gray-400">Empowering students to build their freelance career</p>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Quick Links</h4>
+                    <ul class="space-y-2">
+                        <li><a href="about.html" class="text-gray-400 hover:text-white">About Us</a></li>
+                        <li><a href="contact.html" class="text-gray-400 hover:text-white">Contact</a></li>
+                        <li><a href="privacy.html" class="text-gray-400 hover:text-white">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">For Students</h4>
+                    <ul class="space-y-2">
+                        <li><a href="become-seller.html" class="text-gray-400 hover:text-white">Become a Seller</a></li>
+                        <li><a href="create-profile.html" class="text-gray-400 hover:text-white">Create Profile</a></li>
+                        <li><a href="resources.html" class="text-gray-400 hover:text-white">Resources</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">For Employers</h4>
+                    <ul class="space-y-2">
+                        <li><a href="post-project.html" class="text-gray-400 hover:text-white">Post a Project</a></li>
+                        <li><a href="find-talent.html" class="text-gray-400 hover:text-white">Find Talent</a></li>
+                        <li><a href="pricing.html" class="text-gray-400 hover:text-white">Pricing</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-gray-700 mt-8 pt-8 text-center text-gray-400">
+                <p>&copy; 2024 StudentHire. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Additional Styles -->
+    <style>
+        /* Hover effects for service cards */
+        .group:hover .group-hover\:scale-105 {
+            transform: scale(1.05);
+        }
+
+        /* Category button hover effects */
+        .border.rounded-full {
+            transition: all 0.3s;
+        }
+        
+        .border.rounded-full:hover {
+            background-color: #f3f4f6;
+            border-color: #3b82f6;
+        }
+
+        /* Service card animations */
+        .bg-white {
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        
+        .bg-white:hover {
+            transform: translateY(-5px);
+        }
+
+        /* Featured banner animation */
+        @keyframes pulse {
+            0%, 100% {
+                opacity: 1;
+            }
+            50% {
+                opacity: .8;
+            }
+        }
+        
+        .bg-gradient-to-r {
+            animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+        }
+    </style>
+</body>
+</html>
